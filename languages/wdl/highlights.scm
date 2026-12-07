@@ -15,6 +15,7 @@
   "hints"
   "meta"
   "parameter_meta"
+  "validation"
 ] @keyword
 
 [
@@ -32,6 +33,7 @@
   "after"
   "object"
   "env"
+  "from"
 ] @keyword
 
 ; Types
@@ -191,6 +193,15 @@
 (import_alias
   (identifier) @function . "as" (identifier) @function)
 
+(import_member
+  (identifier) @function)
+
+(symbolic_path
+  (identifier) @namespace)
+
+(symbolic_path
+  "/" @punctuation.delimiter)
+
 ; Struct literal
 
 (struct_literal
@@ -198,3 +209,11 @@
 
 (object_field
   (identifier) @property)
+
+; Deprecated placeholder options: ~{sep=" " x}, ~{default="" y}, ~{true="a" false="b" z}
+(placeholder_option name: _ @property)
+(placeholder_option "=" @operator)
+
+; Placeholder braces: placed after the generic bracket rule so they take precedence
+(placeholder "}" @punctuation.special)
+(string_placeholder "}" @punctuation.special)
