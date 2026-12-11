@@ -8,7 +8,7 @@ repository = "https://github.com/stjude-rust-labs/sprocket-zed"
 
 [grammars.wdl]
 repository = "https://github.com/stjude-rust-labs/tree-sitter-wdl"
-commit = "b986a550a90c2e4ccb874f1f62353aaaf4081adc"
+commit = "5f731840131408ca81569474b075bdf68b8ead3f"
 
 [language_servers.sprocket]
 name = "Sprocket"
