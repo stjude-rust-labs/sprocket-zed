@@ -27,7 +27,7 @@ the [Sprocket](https://github.com/stjude-rust-labs/sprocket) language server.
 
 - **LSP Integration.** Completions, diagnostics, hover documentation,
   go-to-definition, and references powered by Sprocket.
-- **Syntax Highlighting.** Full support for WDL 1.0 through 1.3 via
+- **Syntax Highlighting.** Full support for WDL 1.0 through 1.4 via
   [tree-sitter-wdl](https://github.com/stjude-rust-labs/tree-sitter-wdl).
 - **Bash Injection.** Command blocks are highlighted as bash.
 - **Auto-Download.** Automatically downloads the latest Sprocket release if not
